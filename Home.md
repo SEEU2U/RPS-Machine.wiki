@@ -23,7 +23,7 @@
 ![image](https://github.com/SEEU2U/RPS-Machine/assets/162940944/7afb92e7-2b38-4c10-b548-841c4563a6b3)
 
 
-- 손가락 인식 MediaPipe 단계
+- 손가락 인식 [[MediaPipe]] 단계
 
 이 단계에서 MediaPipe로 웹캠에서 나오는 화면에서 손가락을 포함한 손 전체를 인식합니다.
 
