@@ -31,7 +31,7 @@ Welcome to the RPS-Machine wiki!
 
 이 과정을 통해서 손가락을 몇 번째 마디를 얼마나 구부려 있는지 알 수 있습니다.
 
-- 제스처 인식 KNN 단계
+- 제스처 인식 [[KNN]] 단계
 
 ![image](https://github.com/SEEU2U/RPS-Machine/assets/162940944/e652cdba-c0ad-42d0-a008-22bca34e043d)
 
