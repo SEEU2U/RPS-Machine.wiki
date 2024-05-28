@@ -1,6 +1,7 @@
 # 프로젝트
 ‘RPS-Machine (Rock-Paper-Scissors-Machine)’ 프로젝트는  
-MediaPipe와 KNN을 사용하여 손가락의 마디들을 인식하고 수학적인 계산을 통해 손 동작을 인식함으로써 가위바위보 게임을 구현하는 것입니다.
+MediaPipe와 KNN을 사용하여 손가락의 마디들을 인식하고 수학적인 계산을 통해 손 동작을 인식함으로써  
+가위바위보 게임을 구현하는 것입니다.
 
 
 가위바위보 게임 ( RPS Game )
