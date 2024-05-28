@@ -21,6 +21,7 @@ Welcome to the RPS-Machine wiki!
 ![image](https://github.com/SEEU2U/RPS-Machine/assets/162940944/7afb92e7-2b38-4c10-b548-841c4563a6b3)
 
 
+- 손가락 인식 MediaPipe 단계
 
 
 
