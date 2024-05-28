@@ -16,4 +16,6 @@ Welcome to the RPS-Machine wiki!
 먼저 5번을 이기는 사람이 게임에서 승리합니다.
 
 
+#동작 원리
+
 
