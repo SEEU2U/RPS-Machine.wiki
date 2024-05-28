@@ -43,5 +43,5 @@
 
 승자 결정 단계에서는 앞에서 했던 내용들을 바탕으로 학습된 내용으로 비교하여 승자를 결정합니다.
 
-![하냥이](https://github.com/SEEU2U/RPS-Machine/assets/162940944/68f33edd-e6c5-484c-92e1-ea9d68dd584a)
-![하냥이2](https://github.com/SEEU2U/RPS-Machine/assets/162940944/6bb8e6bd-0b4e-4b39-9f70-e1258b7cb508)
+![스크린샷 2024-05-28 160301](https://github.com/SEEU2U/RPS-Machine/assets/162940944/4f4ad714-9af2-4994-99d3-bc6dd54616ff)
+![스크린샷 2024-05-28 160233](https://github.com/SEEU2U/RPS-Machine/assets/162940944/0a1d5a77-d26b-46f9-9846-3eb20743148b)
