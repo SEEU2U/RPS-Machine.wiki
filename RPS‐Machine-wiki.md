@@ -33,3 +33,7 @@ Welcome to the RPS-Machine wiki!
 
 - 제스처 인식 KNN 단계
 
+![image](https://github.com/SEEU2U/RPS-Machine/assets/162940944/e652cdba-c0ad-42d0-a008-22bca34e043d)
+
+이 단계에서는 앞에 있었던 두 단계를 활용하여서 손을 인식한 장면이 위의 사진에 있는 파일처럼 학습된 파일을 사용하여 그 행동이 무엇인지 인식을 합니다.
+
