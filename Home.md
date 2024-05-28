@@ -45,3 +45,5 @@
 
 ![스크린샷 2024-05-28 160301](https://github.com/SEEU2U/RPS-Machine/assets/162940944/4f4ad714-9af2-4994-99d3-bc6dd54616ff)
 ![스크린샷 2024-05-28 160233](https://github.com/SEEU2U/RPS-Machine/assets/162940944/0a1d5a77-d26b-46f9-9846-3eb20743148b)
+
+>〈 RPS-Machine의 실행 후 승부 결과 화면 〉
